@@ -9,4 +9,4 @@ source /fefs/aswg/workspace/manuel.martinezherresanchez/limpieza/lst-utils/osa-e
 
 
 
-/usr/bin/bash /fefs/aswg/workspace/manuel.martinezherresanchez/limpieza/lst-utils/launch_organize.sh -s --no-gainsel --no-running
+/usr/bin/bash /fefs/aswg/lstosa/src/osa/crontab/launchers/launch_organize.sh -s --no-gainsel --no-running
